@@ -70,10 +70,10 @@ I'm open to collaborating on projects, hackathons, or anything interesting.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jashanpreet-singh-a57384370/)
 [![GitHub](https://img.shields.io/badge/GitHub-jashan2128-181717?style=flat&logo=github&logoColor=white)](https://github.com/jashan2128)
-[![Email](https://img.shields.io/badge/Email-Contact_me-D14836?style=flat&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![Email](https://img.shields.io/badge/Email-Contact_me-D14836?style=flat&logo=gmail&logoColor=white)](mailto:Jashar2113@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=flat&logo=vercel&logoColor=white)](https://jashan2128.github.io/Dev-Battles)
 
-> 📝 &nbsp; Swap `your-email@example.com` above for your real address, and the Portfolio link if you make a dedicated site later.
+
 
 ---
 
